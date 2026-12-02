@@ -2,7 +2,7 @@
 <Project>
 	<PropertyGroup>
 		<VersionPrefix>18.5.0</VersionPrefix>
-		<PreReleaseSuffix>-rc</PreReleaseSuffix>
+		<PreReleaseSuffix>-rc2</PreReleaseSuffix>
 		<TargetFramework>net10.0</TargetFramework>
 		<AssemblyVersion>$(VersionPrefix)</AssemblyVersion>
 		<FileVersion>$(VersionPrefix)</FileVersion>
@@ -23,7 +23,7 @@
 		<PublishRepositoryUrl>true</PublishRepositoryUrl>
 		<IncludeSymbols>true</IncludeSymbols>
 		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
-		<PackageOutputPath>Z:\nuget.local\$(VersionPrefix)$(PreReleaseSuffix)</PackageOutputPath>
+		<PackageOutputPath>Z:\nuget.local</PackageOutputPath>
 	</PropertyGroup>
 
 	<ItemGroup>
