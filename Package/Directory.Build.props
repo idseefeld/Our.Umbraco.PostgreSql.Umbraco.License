@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project>
 	<PropertyGroup>
-		<VersionPrefix>18.3.0</VersionPrefix>
+		<VersionPrefix>18.4.0</VersionPrefix>
 		<PreReleaseSuffix></PreReleaseSuffix>
 		<TargetFramework>net10.0</TargetFramework>
 		<AssemblyVersion>$(VersionPrefix)</AssemblyVersion>
