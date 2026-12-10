@@ -4,6 +4,7 @@
 		<PackageId>Our.Umbraco.PostgreSql.Umbraco.License</PackageId>
 		<Title>Umbraco CMS - Persistence - Umbraco License - PostgreSQL</Title>
 		<Description>Adds support for Umbraco License with PostgreSQL.</Description>
+		<PackageTags>umbraco;umbraco-marketplace</PackageTags>
 		<StaticWebAssetBasePath>\</StaticWebAssetBasePath>
 		<RootNamespace>$(MSBuildProjectName.Replace(" ", "_").Replace(".pack", ""))</RootNamespace>
 	</PropertyGroup>

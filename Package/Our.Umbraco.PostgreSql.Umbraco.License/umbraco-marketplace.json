@@ -1,0 +1,19 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "AuthorDetails": {
+    "Name": "Dirk Seefeld",
+    "ImageUrl": "https://github.com/idseefeld.png",
+    "Url": "https://www.idseefeld.de",
+    "SyncContributorsFromRepository": true
+  },
+  "Category": "Developer Tools",
+  "LicenseType": "Free",
+  "DocumentationUrl": "https://github.com/idseefeld/PostgreSqlForUmbraco/wiki",
+  "IssueTrackerUrl": "https://github.com/idseefeld/Our.Umbraco.PostgreSql.Umbraco.Forms/issues",
+  "PackageType": "Package",
+  "Tags": [ "Database", "PostgreSQL", "Umbraco", "Umbraco.Forms" ],
+  "Title": "PostgreSQL Provider for Umbraco.Forms Extension",
+  "Description": "This package provides a PostgreSQL database provider for Umbraco.Forms, allowing you to use PostgreSQL as the database backend for your Umbraco.Forms installation.",
+  "LookingForContributors": true,
+  "VersionDependencyMode": "SemVer"
+}
