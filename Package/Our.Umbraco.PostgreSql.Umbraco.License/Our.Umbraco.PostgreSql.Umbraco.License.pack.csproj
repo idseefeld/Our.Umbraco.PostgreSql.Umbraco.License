@@ -9,7 +9,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Our.Umbraco.PostgreSql" Version="[18.4.0-rc2,18.5.0)" />
+		<PackageReference Include="Our.Umbraco.PostgreSql" Version="[18.4.0,18.5.0)" />
 	</ItemGroup>
 	
 </Project>
