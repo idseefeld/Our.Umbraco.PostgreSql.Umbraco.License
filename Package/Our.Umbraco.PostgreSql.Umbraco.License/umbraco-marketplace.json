@@ -9,11 +9,11 @@
   "Category": "Developer Tools",
   "LicenseType": "Free",
   "DocumentationUrl": "https://github.com/idseefeld/PostgreSqlForUmbraco/wiki",
-  "IssueTrackerUrl": "https://github.com/idseefeld/Our.Umbraco.PostgreSql.Umbraco.Forms/issues",
+  "IssueTrackerUrl": "https://github.com/idseefeld/Our.Umbraco.PostgreSql.Umbraco.License/issues",
   "PackageType": "Package",
-  "Tags": [ "Database", "PostgreSQL", "Umbraco", "Umbraco.Forms" ],
-  "Title": "PostgreSQL Provider for Umbraco.Forms Extension",
-  "Description": "This package provides a PostgreSQL database provider for Umbraco.Forms, allowing you to use PostgreSQL as the database backend for your Umbraco.Forms installation.",
+  "Tags": [ "Database", "PostgreSQL", "Umbraco", "Umbraco.License" ],
+  "Title": "PostgreSQL Provider for Umbraco.License Extension",
+  "Description": "This package provides a PostgreSQL database provider for Umbraco.License, allowing you to use PostgreSQL as the database backend for your Umbraco.License installation.",
   "LookingForContributors": true,
   "VersionDependencyMode": "SemVer"
 }
